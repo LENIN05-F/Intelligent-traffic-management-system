@@ -1,5 +1,11 @@
 # Intelligent Traffic Management System 🚦
 
+## 🚦 Live Demo
+
+**Try the live application here:**
+
+[Launch Intelligent Traffic Management System](https://intelligent-traffic-management-system-mmrfjnzjft8qco8bvk3sb2.streamlit.app/)
+
 ## Overview
 The Intelligent Traffic Management System is a computer vision-based project designed to detect vehicles from video input and support intelligent traffic signal management.
 
