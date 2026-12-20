@@ -247,7 +247,7 @@ if video_path:
                 mime="video/mp4"
             )
 
-        # Clean up uploaded temporary video
-        if source == "Upload Video" and video_path:
-            if os.path.exists(video_path):
-                os.remove(video_path)
+            # Clean up uploaded temporary video
+            if source == "Upload Video" and video_path:
+                if os.path.exists(video_path):
+                    os.remove(video_path)
